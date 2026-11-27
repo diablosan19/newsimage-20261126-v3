@@ -12,7 +12,7 @@ if (!outDir) {
 }
 mkdirSync(outDir, { recursive: true });
 
-const src = join(process.cwd(), "entry.png");
+const src = join(import.meta.dirname, "entry.png");
 if (!existsSync(src)) {
   console.error("entry.png is missing from the repository");
   process.exit(1);
